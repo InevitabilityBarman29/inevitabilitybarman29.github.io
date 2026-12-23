@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mytechiemuse.github.io/toolverse/sitemap.xml
